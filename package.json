@@ -1,0 +1,30 @@
+{
+  "license": "0BSD",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "axios": "*",
+    "redux": "5.0.0",
+    "react-redux": "*",
+    "@types/react": "19.0.0",
+    "@reduxjs/toolkit": "^2.2.5",
+    "react-native-svg": "15.12.1",
+    "@expo/vector-icons": "^15.0.3",
+    "react-native-paper": "4.9.2",
+    "lucide-react-native": "*",
+    "react-native-screens": "~4.16.0",
+    "react-native-animatable": "*",
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "react-native-safe-area-context": "~5.6.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "uuid": "*",
+    "@react-native-picker/picker": "2.11.1"
+  },
+  "private": true
+}
